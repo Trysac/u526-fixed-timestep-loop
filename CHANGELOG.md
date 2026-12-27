@@ -9,4 +9,5 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- Add `FixedLoop` fixed timestep loop with catch-up limit, time scale, `interpolate` and `FrameProfiler` with nearest-rank percentiles, driven by an injected `Clock`.
 - Initial project structure from the factory utility template.
